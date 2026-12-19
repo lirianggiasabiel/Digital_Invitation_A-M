@@ -1,0 +1,390 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Undangan Pernikahan — Ajis &amp; Maesaroh</title>
+  <link rel="stylesheet" href="style.css?v=31" />
+</head>
+<body>
+  <audio id="weddingMusic" loop preload="auto">
+    <source src="KASIH_PUTIH_%E2%80%93_Orkestra_Ciptaan_Yovie_Widianto_Javanese_Symphony-320.mp3" type="audio/mpeg" />
+  </audio>
+
+  <button type="button" id="musicControl" class="music-control" aria-label="Matikan musik" title="Matikan musik" hidden>
+    <svg class="music-icon-on" viewBox="0 0 24 24" fill="none" aria-hidden="true">
+      <path d="M9 18V5l10-2v13" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/>
+      <circle cx="6" cy="18" r="3" fill="currentColor"/>
+      <circle cx="16" cy="16" r="3" fill="currentColor"/>
+    </svg>
+    <svg class="music-icon-off" viewBox="0 0 24 24" fill="none" aria-hidden="true">
+      <path d="M9 18V5l10-2v13M9 9l10-2" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/>
+      <path d="M4 4l16 16" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"/>
+    </svg>
+  </button>
+
+  <!-- Layar Pembuka Gapura Emas dengan Foto Transparan Jelas di Belakang & Hiasan Bunga -->
+  <div id="splashGate" class="splash-gate" role="dialog" aria-modal="true" aria-label="Pembuka Undangan Pernikahan">
+    <div class="splash-bg-transparent" aria-hidden="true"></div>
+
+    <div class="splash-frame">
+      <!-- Hiasan Bunga Sudut di Gapura Depan -->
+      <svg class="floral-corner floral-tl" viewBox="0 0 100 100" fill="none" aria-hidden="true">
+        <path d="M12 72C18 46 38 24 68 14" stroke="#f5d693" stroke-width="2.2" stroke-linecap="round" />
+        <ellipse cx="28" cy="44" rx="11" ry="5.5" transform="rotate(-35 28 44)" fill="#7ea16b" />
+        <ellipse cx="46" cy="26" rx="11" ry="5.5" transform="rotate(-22 46 26)" fill="#88ab74" />
+        <circle cx="22" cy="24" r="13" fill="#9c213d" stroke="#f5d693" stroke-width="1.2" />
+        <circle cx="22" cy="24" r="8" fill="#ba2e4e" />
+        <circle cx="22" cy="24" r="3.5" fill="#f5d693" />
+        <circle cx="38" cy="14" r="9" fill="#fbf4e8" stroke="#d4a857" stroke-width="1" />
+        <circle cx="38" cy="14" r="3" fill="#d4a857" />
+        <circle cx="14" cy="40" r="8.5" fill="#f2d6c9" />
+      </svg>
+      <svg class="floral-corner floral-tr" viewBox="0 0 100 100" fill="none" aria-hidden="true">
+        <path d="M12 72C18 46 38 24 68 14" stroke="#f5d693" stroke-width="2.2" stroke-linecap="round" />
+        <ellipse cx="28" cy="44" rx="11" ry="5.5" transform="rotate(-35 28 44)" fill="#7ea16b" />
+        <ellipse cx="46" cy="26" rx="11" ry="5.5" transform="rotate(-22 46 26)" fill="#88ab74" />
+        <circle cx="22" cy="24" r="13" fill="#9c213d" stroke="#f5d693" stroke-width="1.2" />
+        <circle cx="22" cy="24" r="8" fill="#ba2e4e" />
+        <circle cx="22" cy="24" r="3.5" fill="#f5d693" />
+        <circle cx="38" cy="14" r="9" fill="#fbf4e8" stroke="#d4a857" stroke-width="1" />
+        <circle cx="38" cy="14" r="3" fill="#d4a857" />
+        <circle cx="14" cy="40" r="8.5" fill="#f2d6c9" />
+      </svg>
+      <svg class="floral-corner floral-bl" viewBox="0 0 100 100" fill="none" aria-hidden="true">
+        <path d="M12 72C18 46 38 24 68 14" stroke="#f5d693" stroke-width="2.2" stroke-linecap="round" />
+        <ellipse cx="28" cy="44" rx="11" ry="5.5" transform="rotate(-35 28 44)" fill="#7ea16b" />
+        <ellipse cx="46" cy="26" rx="11" ry="5.5" transform="rotate(-22 46 26)" fill="#88ab74" />
+        <circle cx="22" cy="24" r="13" fill="#9c213d" stroke="#f5d693" stroke-width="1.2" />
+        <circle cx="22" cy="24" r="8" fill="#ba2e4e" />
+        <circle cx="22" cy="24" r="3.5" fill="#f5d693" />
+        <circle cx="38" cy="14" r="9" fill="#fbf4e8" stroke="#d4a857" stroke-width="1" />
+        <circle cx="38" cy="14" r="3" fill="#d4a857" />
+        <circle cx="14" cy="40" r="8.5" fill="#f2d6c9" />
+      </svg>
+      <svg class="floral-corner floral-br" viewBox="0 0 100 100" fill="none" aria-hidden="true">
+        <path d="M12 72C18 46 38 24 68 14" stroke="#f5d693" stroke-width="2.2" stroke-linecap="round" />
+        <ellipse cx="28" cy="44" rx="11" ry="5.5" transform="rotate(-35 28 44)" fill="#7ea16b" />
+        <ellipse cx="46" cy="26" rx="11" ry="5.5" transform="rotate(-22 46 26)" fill="#88ab74" />
+        <circle cx="22" cy="24" r="13" fill="#9c213d" stroke="#f5d693" stroke-width="1.2" />
+        <circle cx="22" cy="24" r="8" fill="#ba2e4e" />
+        <circle cx="22" cy="24" r="3.5" fill="#f5d693" />
+        <circle cx="38" cy="14" r="9" fill="#fbf4e8" stroke="#d4a857" stroke-width="1" />
+        <circle cx="38" cy="14" r="3" fill="#d4a857" />
+        <circle cx="14" cy="40" r="8.5" fill="#f2d6c9" />
+      </svg>
+
+      <!-- Ornamen Emas Puncak Gapura -->
+      <svg class="gapura-crest" viewBox="0 0 120 24" fill="none" aria-hidden="true">
+        <path d="M14 20C32 8 48 6 60 3C72 6 88 8 106 20" stroke="#f5d693" stroke-width="1.8" />
+        <polygon points="60,1 65,8 60,15 55,8" fill="#f5d693" />
+        <circle cx="36" cy="11" r="2.2" fill="#f5d693" />
+        <circle cx="84" cy="11" r="2.2" fill="#f5d693" />
+      </svg>
+
+      <div class="splash-title">Undangan Pernikahan</div>
+      <div class="splash-names">
+        Ajis
+        <span>&amp;</span>
+        Maesaroh
+      </div>
+
+      <!-- Foto Depan di Layar Pembuka -->
+      <div class="splash-hero-photo">
+        <div class="splash-hero-inner">
+          <img
+            src="kartun_pengantin.jpeg"
+            alt="Foto Pengantin Ajis dan Maesaroh"
+            onerror="this.style.display='none'; this.parentElement.innerHTML='<span style=\'font-family:Segoe UI,sans-serif;font-size:11px;color:#f5d693;font-weight:700;padding:8px;\'>Foto Depan<br/>(kartun_pengantin.jpeg)</span>';"
+          />
+        </div>
+      </div>
+
+      <div class="splash-date">Minggu, 3 Januari 2027 &bull; Pasar Kemis</div>
+      <button type="button" id="openInvitationBtn" class="btn-open">
+        <span>Buka Undangan</span>
+        <span aria-hidden="true">&#10022;</span>
+      </button>
+    </div>
+  </div>
+
+  <!-- Isi Utama Undangan -->
+  <div id="invitationShell" class="invitation-shell">
+    <main class="main-card">
+      <!-- Foto Pelaminan Penuh Transparan + Lapisan Burgundy Lembut + Bingkai Emas Dalam -->
+      <div class="pelaminan-transparent-bg" aria-hidden="true"></div>
+      <div class="pelaminan-burgundy-overlay" aria-hidden="true"></div>
+      <div class="gold-inner-border" aria-hidden="true"></div>
+
+      <!-- Hiasan Bunga Sudut di Bagian Dalam -->
+      <svg class="floral-corner floral-tl" viewBox="0 0 100 100" fill="none" aria-hidden="true">
+        <path d="M12 72C18 46 38 24 68 14" stroke="#f5d693" stroke-width="2.2" stroke-linecap="round" />
+        <ellipse cx="28" cy="44" rx="11" ry="5.5" transform="rotate(-35 28 44)" fill="#7ea16b" />
+        <ellipse cx="46" cy="26" rx="11" ry="5.5" transform="rotate(-22 46 26)" fill="#88ab74" />
+        <circle cx="22" cy="24" r="13" fill="#9c213d" stroke="#f5d693" stroke-width="1.2" />
+        <circle cx="22" cy="24" r="8" fill="#ba2e4e" />
+        <circle cx="22" cy="24" r="3.5" fill="#f5d693" />
+        <circle cx="38" cy="14" r="9" fill="#fbf4e8" stroke="#d4a857" stroke-width="1" />
+        <circle cx="38" cy="14" r="3" fill="#d4a857" />
+        <circle cx="14" cy="40" r="8.5" fill="#f2d6c9" />
+      </svg>
+      <svg class="floral-corner floral-tr" viewBox="0 0 100 100" fill="none" aria-hidden="true">
+        <path d="M12 72C18 46 38 24 68 14" stroke="#f5d693" stroke-width="2.2" stroke-linecap="round" />
+        <ellipse cx="28" cy="44" rx="11" ry="5.5" transform="rotate(-35 28 44)" fill="#7ea16b" />
+        <ellipse cx="46" cy="26" rx="11" ry="5.5" transform="rotate(-22 46 26)" fill="#88ab74" />
+        <circle cx="22" cy="24" r="13" fill="#9c213d" stroke="#f5d693" stroke-width="1.2" />
+        <circle cx="22" cy="24" r="8" fill="#ba2e4e" />
+        <circle cx="22" cy="24" r="3.5" fill="#f5d693" />
+        <circle cx="38" cy="14" r="9" fill="#fbf4e8" stroke="#d4a857" stroke-width="1" />
+        <circle cx="38" cy="14" r="3" fill="#d4a857" />
+        <circle cx="14" cy="40" r="8.5" fill="#f2d6c9" />
+      </svg>
+      <svg class="floral-corner floral-bl" viewBox="0 0 100 100" fill="none" aria-hidden="true">
+        <path d="M12 72C18 46 38 24 68 14" stroke="#f5d693" stroke-width="2.2" stroke-linecap="round" />
+        <ellipse cx="28" cy="44" rx="11" ry="5.5" transform="rotate(-35 28 44)" fill="#7ea16b" />
+        <ellipse cx="46" cy="26" rx="11" ry="5.5" transform="rotate(-22 46 26)" fill="#88ab74" />
+        <circle cx="22" cy="24" r="13" fill="#9c213d" stroke="#f5d693" stroke-width="1.2" />
+        <circle cx="22" cy="24" r="8" fill="#ba2e4e" />
+        <circle cx="22" cy="24" r="3.5" fill="#f5d693" />
+        <circle cx="38" cy="14" r="9" fill="#fbf4e8" stroke="#d4a857" stroke-width="1" />
+        <circle cx="38" cy="14" r="3" fill="#d4a857" />
+        <circle cx="14" cy="40" r="8.5" fill="#f2d6c9" />
+      </svg>
+      <svg class="floral-corner floral-br" viewBox="0 0 100 100" fill="none" aria-hidden="true">
+        <path d="M12 72C18 46 38 24 68 14" stroke="#f5d693" stroke-width="2.2" stroke-linecap="round" />
+        <ellipse cx="28" cy="44" rx="11" ry="5.5" transform="rotate(-35 28 44)" fill="#7ea16b" />
+        <ellipse cx="46" cy="26" rx="11" ry="5.5" transform="rotate(-22 46 26)" fill="#88ab74" />
+        <circle cx="22" cy="24" r="13" fill="#9c213d" stroke="#f5d693" stroke-width="1.2" />
+        <circle cx="22" cy="24" r="8" fill="#ba2e4e" />
+        <circle cx="22" cy="24" r="3.5" fill="#f5d693" />
+        <circle cx="38" cy="14" r="9" fill="#fbf4e8" stroke="#d4a857" stroke-width="1" />
+        <circle cx="38" cy="14" r="3" fill="#d4a857" />
+        <circle cx="14" cy="40" r="8.5" fill="#f2d6c9" />
+      </svg>
+
+      <!-- Judul Depan & Nama Pengantin -->
+      <header class="hero reveal-item">
+        <div class="front-heading">Undangan Pernikahan</div>
+        <h1 class="couple-names">
+          Ajis
+          <span class="amp">&amp;</span>
+          Maesaroh
+        </h1>
+        <div class="ornament-divider" aria-hidden="true">
+          <span class="diamond"></span>
+        </div>
+        <div class="bismillah-arabic" lang="ar" dir="rtl">بِسْمِ اللَّهِ الرَّحْمَٰنِ الرَّحِيمِ</div>
+        <p class="intro-text">
+          Dengan memohon rahmat dan ridho<br class="mobile-intro-break" />
+          Allah SWT, kami bermaksud mengundang<br class="mobile-intro-break" />
+          <span class="intro-guest">Bapak/Ibu/Saudara/i</span> untuk hadir serta<br class="mobile-intro-break" />
+          memberikan doa restu pada hari<br class="mobile-intro-break" />
+          bahagia pernikahan kami.
+        </p>
+      </header>
+
+      <!-- 2 Foto Mempelai & Nama Orang Tua -->
+      <section class="reveal-item" aria-label="Profil Mempelai">
+        <div class="couple-grid">
+          <div class="member-card">
+            <div class="photo-ring">
+              <div class="photo-box">
+                <img
+                  src="kartun_ajis.jpeg"
+                  alt="Foto Mempelai Pria Ajis"
+                  onerror="this.style.display='none'; this.parentElement.innerHTML='<span style=\'font-family:Segoe UI,sans-serif;font-size:12px;color:#f5d693;font-weight:700;padding:10px;\'>Foto Ajis<br/>(kartun_ajis.jpeg)</span>';"
+                />
+              </div>
+            </div>
+            <div class="member-label">Mempelai Pria</div>
+            <div class="member-name">Ajis</div>
+            <p class="member-parents">
+              Anak ke 3 dari<br />
+              Bapak Alm. Buang MC &amp; Ibu Lelah
+            </p>
+          </div>
+
+          <div class="member-card">
+            <div class="photo-ring">
+              <div class="photo-box">
+                <img
+                  src="kartun_maesaroh.jpeg"
+                  alt="Foto Mempelai Wanita Maesaroh"
+                  onerror="this.style.display='none'; this.parentElement.innerHTML='<span style=\'font-family:Segoe UI,sans-serif;font-size:12px;color:#f5d693;font-weight:700;padding:10px;\'>Foto Maesaroh<br/>(kartun_maesaroh.jpeg)</span>';"
+                />
+              </div>
+            </div>
+            <div class="member-label">Mempelai Wanita</div>
+            <div class="member-name">Maesaroh</div>
+            <p class="member-parents">
+              Anak ke 3 dari<br />
+              Bapak Kusnaedi &amp; Ibu Ulis
+            </p>
+          </div>
+        </div>
+      </section>
+
+      <!-- Hitung Mundur Menuju 3 Januari 2027 -->
+      <section class="countdown-panel reveal-item" aria-label="Hitung Mundur Acara">
+        <div class="countdown-title">
+          <span class="countdown-kicker">Hitung Mundur</span>
+          <span class="countdown-date">Minggu, 3 Januari 2027</span>
+        </div>
+        <div id="countdownDisplay" class="countdown-grid">
+          <div class="cd-box">
+            <div id="cdDays" class="cd-num">00</div>
+            <div class="cd-unit">Hari</div>
+          </div>
+          <div class="cd-box">
+            <div id="cdHours" class="cd-num">00</div>
+            <div class="cd-unit">Jam</div>
+          </div>
+          <div class="cd-box">
+            <div id="cdMinutes" class="cd-num">00</div>
+            <div class="cd-unit">Menit</div>
+          </div>
+          <div class="cd-box">
+            <div id="cdSeconds" class="cd-num">00</div>
+            <div class="cd-unit">Detik</div>
+          </div>
+        </div>
+      </section>
+
+      <!-- Jadwal Akad & Resepsi + Alamat + Google Maps -->
+      <section class="reveal-item" aria-label="Jadwal dan Lokasi Acara">
+        <div class="schedule-grid">
+          <div class="schedule-card">
+            <h2 class="schedule-heading">Akad Nikah</h2>
+            <p class="schedule-line"><strong>Hari/Tanggal:</strong> Minggu, 3 Januari 2027</p>
+            <p class="schedule-line"><strong>Waktu:</strong> Jam 08.00 WIB</p>
+            <p class="schedule-line"><strong>Tempat:</strong> Jl. Pengodokan Kaler, RT 1/RW 1, Kuta Bumi, Kec. Pasar Kemis, Kab. Tangerang, Banten</p>
+          </div>
+
+          <div class="schedule-card">
+            <h2 class="schedule-heading">Resepsi Pernikahan</h2>
+            <p class="schedule-line"><strong>Hari/Tanggal:</strong> Minggu, 3 Januari 2027</p>
+            <p class="schedule-line"><strong>Waktu:</strong> Jam 09.00 WIB &ndash; Selesai</p>
+            <p class="schedule-line"><strong>Tempat:</strong> Jl. Pengodokan Kaler, RT 1/RW 1, Kuta Bumi, Kec. Pasar Kemis, Kab. Tangerang, Banten</p>
+          </div>
+        </div>
+
+        <div class="location-panel">
+          <div class="location-tag">Alamat Acara &amp; Google Maps</div>
+          <p class="location-text">
+            Jl. Pengodokan Kaler, RT 1/RW 1, Kuta Bumi, Kecamatan Pasar Kemis, Kab. Tangerang, Banten
+          </p>
+          <a
+            class="btn-gold"
+            href="https://maps.app.goo.gl/QZEJhqrRy1pSLQR1A" target="_blank">Buka Google Maps</a>
+        </div>
+      </section>
+
+      <!-- Kartu Ucapan untuk Pengantin -->
+      <section class="ivory-section reveal-item" aria-label="Kartu Ucapan Pengantin">
+        <h2 class="ivory-title">Kartu Ucapan &amp; Doa</h2>
+        <p class="ivory-sub">
+          Tuliskan doa dan ucapan hangat untuk Ajis &amp; Maesaroh.
+        </p>
+
+        <form id="wishForm">
+          <div class="field">
+            <label for="wishName">Nama Pengirim</label>
+            <input
+              type="text"
+              id="wishName"
+              placeholder="Nama Anda"
+              required
+            />
+          </div>
+
+          <div class="field">
+            <label for="wishRelation">Hubungan / Sapaan</label>
+            <input
+              type="text"
+              id="wishRelation"
+              placeholder="Contoh: Sahabat, Keluarga, Rekan Kerja"
+            />
+          </div>
+
+          <div class="field">
+            <label for="wishMessage">Pesan &amp; Doa untuk Pengantin</label>
+            <textarea
+              id="wishMessage"
+              placeholder="Semoga menjadi keluarga yang sakinah, mawaddah, warahmah..."
+              required
+            ></textarea>
+          </div>
+
+          <button type="submit" class="btn-burgundy-action">
+            Pasang Kartu Ucapan
+          </button>
+        </form>
+
+        <div id="wishesList" class="wishes-board" aria-live="polite"></div>
+      </section>
+
+      <!-- Informasi Rekening untuk Hadiah -->
+      <section class="bank-section reveal-item" aria-label="Informasi Rekening Bank">
+        <div class="bank-icon" aria-hidden="true">
+          <svg viewBox="0 0 48 48" fill="none">
+            <rect x="7" y="19" width="34" height="20" rx="3" stroke="currentColor" stroke-width="2" />
+            <path d="M24 6L42 16H6L24 6Z" fill="currentColor" />
+            <path d="M12 24V34M24 24V34M36 24V34" stroke="currentColor" stroke-width="2" />
+          </svg>
+        </div>
+        <div class="bank-content">
+          <h2 class="bank-title">
+            <span>Kirim Hadiah</span>
+            <span class="bank-title-amp">&amp;</span>
+            <span>Amplop Digital</span>
+          </h2>
+          <p class="bank-sub">Tanpa mengurangi rasa hormat, Anda dapat mengirimkan tanda kasih melalui:</p>
+          <div class="bank-cards">
+            <div class="bank-card bank-card--mandiri">
+              <div class="bank-account-row">
+                <div class="bank-account-label">Nomor Rekening Bank Mandiri</div>
+                <span id="bankAccountNumber" class="bank-account-number">1760007551227</span>
+                <button id="copyBankAccount" class="copy-account-btn" type="button" data-account="1760007551227" aria-label="Salin nomor rekening Ajis">
+                  <svg viewBox="0 0 24 24" fill="none" aria-hidden="true">
+                    <rect x="8" y="8" width="11" height="11" rx="2" stroke="currentColor" stroke-width="1.8" />
+                    <path d="M16 8V6C16 4.89543 15.1046 4 14 4H6C4.89543 4 4 4.89543 4 6V14C4 15.1046 4.89543 16 6 16H8" stroke="currentColor" stroke-width="1.8" />
+                  </svg>
+                  <span>Salin</span>
+                </button>
+              </div>
+              <div class="bank-owner">a.n. Ajis</div>
+            </div>
+
+            <div class="bank-card bank-card--permata">
+              <div class="bank-account-row">
+                <div class="bank-account-label">Nomor Rekening Permata Bank</div>
+                <span class="bank-account-number">9931022137</span>
+                <button class="copy-account-btn" type="button" data-account="9931022137" aria-label="Salin nomor rekening Maesaroh">
+                  <svg viewBox="0 0 24 24" fill="none" aria-hidden="true">
+                    <rect x="8" y="8" width="11" height="11" rx="2" stroke="currentColor" stroke-width="1.8" />
+                    <path d="M16 8V6C16 4.89543 15.1046 4 14 4H6C4.89543 4 4 4.89543 4 6V14C4 15.1046 4.89543 16 6 16H8" stroke="currentColor" stroke-width="1.8" />
+                  </svg>
+                  <span>Salin</span>
+                </button>
+              </div>
+              <div class="bank-owner">a.n. Maesaroh</div>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <footer class="closing-footer reveal-item">
+        <p>
+          Merupakan suatu kehormatan<br class="closing-mobile-break" />
+          dan kebahagiaan bagi kami apabila<br class="closing-mobile-break" />
+          <span class="closing-guest">Bapak/Ibu/Saudara/i</span><br class="closing-mobile-break" />
+          berkenan hadir.
+        </p>
+        <div class="closing-names">Ajis &amp; Maesaroh</div>
+      </footer>
+    </main>
+  </div>
+
+  <script src="script.js?v=28"></script>
+</body>
+</html>
